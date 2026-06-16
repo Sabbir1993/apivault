@@ -1,0 +1,62 @@
+{
+    "name": "api-vault-desktop",
+    "version": "1.0.2",
+    "description": "Native Desktop Client for ApiVault",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron .",
+        "dev": "electron .",
+        "build": "electron-builder"
+    },
+    "build": {
+        "appId": "com.apivault.desktop",
+        "productName": "ApiVault",
+        "directories": {
+            "output": "dist"
+        },
+        "win": {
+            "target": "nsis",
+            "icon": "resources/icons/logo.png",
+            "artifactName": "ApiVault_setup_${version}.${ext}"
+        },
+        "linux": {
+            "target": "AppImage",
+            "icon": "resources/icons/logo.png",
+            "artifactName": "ApiVault_setup_${version}.${ext}",
+            "category": "Development"
+        },
+        "mac": {
+            "target": "dmg",
+            "icon": "resources/icons/logo.png",
+            "artifactName": "ApiVault_setup_${version}.${ext}"
+        },
+        "nsis": {
+            "oneClick": false,
+            "allowToChangeInstallationDirectory": true
+        },
+        "files": [
+            "**/*",
+            "build/icon.*"
+        ],
+        "publish": [
+            {
+                "provider": "generic",
+                "url": "https://apivault.sslwireless.com/natives/"
+            }
+        ]
+    },
+    "keywords": [],
+    "author": "ApiVault Team",
+    "license": "ISC",
+    "dependencies": {
+        "axios": "^1.6.7",
+        "axios-cookiejar-support": "^6.0.5",
+        "electron-updater": "^6.8.3",
+        "form-data": "^4.0.5",
+        "tough-cookie": "^6.0.1"
+    },
+    "devDependencies": {
+        "electron": "^28.2.0",
+        "electron-builder": "^24.9.1"
+    }
+}
