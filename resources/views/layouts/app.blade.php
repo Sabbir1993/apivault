@@ -363,7 +363,7 @@
                         <!-- Logo -->
                         <div class="shrink-0 flex items-center gap-3">
                             <a href="{{ route('dashboard') }}" class="font-bold text-lg text-text-main flex items-center gap-2">
-                                <img src="{{ asset('assets/images/ssl-wireless.png') }}" alt="SSL Wireless" class="h-8 brightness-0 invert" :class="$store.theme.current === 'light' ? 'brightness-100 invert-0' : ''">
+                                <img src="{{ asset('assets/images/ssl-wireless.png') }}" alt="SSL Wireless" class="h-8 rounded-lg" :class="$store.theme.current === 'light' ? 'brightness-100 invert-0' : ''">
                                 <span>ApiVault</span>
                             </a>
                             <template x-if="window.IS_NATIVE">
