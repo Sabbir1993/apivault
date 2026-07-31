@@ -166,7 +166,7 @@
         @endif
 
         // Axios Configuration
-        axios.defaults.timeout = 120000; // 2 minutes
+        axios.defaults.timeout = 600000; // 10 minutes
         axios.defaults.baseURL = '{{ config("app.url") }}';
         axios.defaults.headers.common['X-Requested-With'] = 'XMLHttpRequest';
         axios.defaults.headers.common['X-CSRF-TOKEN'] = document.querySelector('meta[name="csrf-token"]').getAttribute('content');

@@ -1096,6 +1096,7 @@
                                 url: url,
                                 headers: headers,
                                 data: data,
+                                timeout: 600000, // 10 minutes
                                 responseType: 'arraybuffer'
                             };
 
@@ -1188,6 +1189,7 @@
                             url: url,
                             headers: headers,
                             data: data,
+                            timeout: 600000, // 10 minutes
                             responseType: 'arraybuffer',
                             validateStatus: () => true
                         })

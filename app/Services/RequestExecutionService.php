@@ -65,7 +65,7 @@ class RequestExecutionService
 
             // 2. Prepare Guzzle Client Options
             $guzzleOptions = [
-                'timeout' => 30,
+                'timeout' => 600, // 10 minutes
                 'allow_redirects' => true,
                 'http_errors' => false, // Don't throw on 4xx/5xx
                 'verify' => true, // Default to true, will be overridden by environment

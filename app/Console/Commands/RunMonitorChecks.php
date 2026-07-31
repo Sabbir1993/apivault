@@ -31,7 +31,7 @@ class RunMonitorChecks extends Command
             $errorMessage = null;
 
             try {
-                $httpRequest = Http::timeout(30)
+                $httpRequest = Http::timeout(600) // 10 minutes
                     ->withoutVerifying()
                     ->withHeaders($monitor->headers ?? []);
 

@@ -297,7 +297,7 @@ ipcMain.handle('send-native-request', async (event, config) => {
       url: config.url,
       data: data,
       headers: headers,
-      timeout: config.timeout || 30000,
+      timeout: config.timeout || 600000, // 10 minutes (600,000 ms)
       responseType: config.responseType || 'json',
       validateStatus: () => true,
       // Use shared agents for performance
